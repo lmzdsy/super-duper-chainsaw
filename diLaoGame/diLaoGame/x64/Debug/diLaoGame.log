@@ -1,0 +1,25 @@
+﻿  main.cpp
+D:\1-2C++\diLaoGame\diLaoGame\EasyXInputBox.h(61,59): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\1-2C++\diLaoGame\diLaoGame\EasyXInputBox.h(61,25): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“main.cpp”)
+  
+D:\1-2C++\diLaoGame\diLaoGame\main.cpp(2776,45): error C2039: "switchToMain": 不是 "Map" 的成员
+      D:\1-2C++\diLaoGame\diLaoGame\main.cpp(901,7):
+      参见“Map”的声明
+  
+D:\1-2C++\diLaoGame\diLaoGame\main.cpp(2808,45): error C2039: "switchToSecret": 不是 "Map" 的成员
+      D:\1-2C++\diLaoGame\diLaoGame\main.cpp(901,7):
+      参见“Map”的声明
+  
+D:\1-2C++\diLaoGame\diLaoGame\main.cpp(2859,29): error C2039: "switchToMain": 不是 "Map" 的成员
+      D:\1-2C++\diLaoGame\diLaoGame\main.cpp(901,7):
+      参见“Map”的声明
+  
+D:\1-2C++\diLaoGame\diLaoGame\main.cpp(2876,29): error C2039: "switchToSecret": 不是 "Map" 的成员
+      D:\1-2C++\diLaoGame\diLaoGame\main.cpp(901,7):
+      参见“Map”的声明
+  
+D:\1-2C++\diLaoGame\diLaoGame\main.cpp(3213,68): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+D:\1-2C++\diLaoGame\diLaoGame\main.cpp(3526,15): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
